@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow // Minimal Task Architecture</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>TaskFlow</h1>
+      <p class="subtitle">Streamlined task management</p>
+    </header>
+
+    <section class="input-section">
+      <form id="todo-form" autocomplete="off">
+        <label for="todo-input" class="sr-only">Create a new task</label>
+        <input 
+          type="text" 
+          id="todo-input" 
+          placeholder="What needs to be done?" 
+          required
+        >
+        <button type="submit" aria-label="Add task">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+        </button>
+      </form>
+    </section>
+
+    <section class="control-section">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <span id="task-count" class="task-count">0 items left</span>
+    </section>
+
+    <section class="list-section">
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
